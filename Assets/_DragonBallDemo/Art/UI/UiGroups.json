@@ -1,0 +1,565 @@
+{
+ "note": "Panels/<Group>: sprites of one feature group (by layouts and Lua code; 250 placed by their original folder). Common: used by several groups. Icons/<Kind>: picked by id from data tables. Other: not traced.",
+ "groups": {
+  "Battle": {
+   "screens": [
+    "action_nengliangbaoman",
+    "tanchu_juqing_zhezhao",
+    "tanchu_zanting",
+    "zhandoujiemian"
+   ],
+   "sprites": 45
+  },
+  "Bag": {
+   "screens": [
+    "beibao",
+    "beibao_duanzaojinglian",
+    "Item_beibao_crystal",
+    "Item_beibao_daoju",
+    "Item_beibao_yingxiong",
+    "Item_beibao_zhuangbei",
+    "tanchu_chushou"
+   ],
+   "sprites": 25
+  },
+  "Upgrade": {
+   "screens": [
+    "biangqiang_niudan_huodeyingxiong",
+    "bianqiang_fuwen",
+    "bianqiang_fuwen_single",
+    "bianqiang_niudan",
+    "bianqiang_xiaohuoban",
+    "bianqiang_xiulian",
+    "Item_bianqiang_xiaohuoban",
+    "tanchu_peiyangshi_gaizao",
+    "tanchu_xiulian_ewaijiacheng",
+    "zhujiemian_peiyangshi",
+    "zhujiemian_xiulian",
+    "zhujiemian_xiulian_room"
+   ],
+   "sprites": 111
+  },
+  "MiniGame": {
+   "screens": [
+    "carnie_main",
+    "dice_fail",
+    "dice_play",
+    "dice_win",
+    "dice_xiazhuxuanze",
+    "guaguale_play",
+    "guaguale_theme",
+    "Item_dice_record",
+    "Item_dice_recorder",
+    "Item_guaguale_page",
+    "Item_pokerRank",
+    "Item_qa_rank",
+    "Playground_Poker",
+    "qa_main",
+    "qa_rank",
+    "racehores_item",
+    "racehorse_jiesuan",
+    "racehorse_main",
+    "racehorse_rank",
+    "racehorse_rank_item",
+    "racehorse_realtimebet",
+    "racehorse_realtimebet_item",
+    "racehorse_tanchukuang",
+    "racehorse_xiazhu",
+    "tanchu_poker_jianglihuode",
+    "tanchu_poker_jiangliyulan"
+   ],
+   "sprites": 142
+  },
+  "Shop": {
+   "screens": [
+    "chongzhi",
+    "chongzhitongzhi",
+    "dianjinshou",
+    "Item_buchongtili",
+    "item_buyItem",
+    "Item_chongzhi",
+    "Item_dianjinshou",
+    "Item_libao_VIPtequan",
+    "Item_shangdian",
+    "Item_tequan",
+    "libao_VIPtequan",
+    "tanchu_goumai_duoge",
+    "tanchu_libao",
+    "tanchu_tilibuchong",
+    "tequan",
+    "zhujiemian_shangdian"
+   ],
+   "sprites": 69
+  },
+  "Popup": {
+   "screens": [
+    "cmd",
+    "damper",
+    "damper_net",
+    "msgBox",
+    "myConsole",
+    "tanchukuang",
+    "tanchukuang_buchongtili",
+    "tanchukuang_buyItem",
+    "tanchukuang_character",
+    "tanchukuang_character_reflush",
+    "tanchukuang_friendsys_like",
+    "tanchukuang_guaguale",
+    "tanchukuang_jiangli_skxld",
+    "tanchukuang_poker",
+    "tanchukuang_qingtongjiangli",
+    "tanchukuang_skxld",
+    "tanchukuang_tongyongjiangli",
+    "tanchu_tips"
+   ],
+   "sprites": 4
+  },
+  "Friend": {
+   "screens": [
+    "friendsys",
+    "friendsys_applylist",
+    "friendsys_blacklist",
+    "friendsys_catch",
+    "friendsys_catchservant",
+    "friendsys_catchservant_chooseservant",
+    "friendsys_changeqianming",
+    "friendsys_chatwindow",
+    "friendsys_choose_servanthead",
+    "friendsys_delfriend",
+    "friendsys_findfriend",
+    "friendsys_friendlist",
+    "friendsys_head",
+    "friendsys_input_applyinfo",
+    "friendsys_lookfriend_detail",
+    "friendsys_replacehero",
+    "friendsys_send_chip",
+    "friendsys_send_piece",
+    "friendsys_suoqupiece",
+    "Item_friendsys_applylist",
+    "Item_friendsys_blackmember",
+    "Item_friendsys_chathead1",
+    "Item_friendsys_chathead2",
+    "Item_friendsys_chathead3",
+    "Item_friendsys_chatwindow_face",
+    "Item_friendsys_face",
+    "Item_friendsys_findfriend",
+    "Item_friendsys_friendlist",
+    "Item_friendsys_friend_apply",
+    "Item_friendsys_head",
+    "Item_friendsys_list",
+    "Item_friendsys_menu",
+    "Item_friendsys_piece",
+    "Item_friendsys_replacehero",
+    "Item_friendsys_servant",
+    "Item_friendsys_suoqupiece",
+    "Item_haoyou_mohusousuo",
+    "Item_haoyou_shenhemingdan",
+    "Item_haoyou_siliao1",
+    "Item_haoyou_siliao2",
+    "Item_zhujiemian_haoyou",
+    "tanchu_friendsys_askpiece",
+    "tanchu_friendsys_removeblack",
+    "tanchu_haoyou_shenhemingdan",
+    "tanchu_haoyou_siliao",
+    "Tips_haoyou",
+    "Tips_haoyou_mohusousuo",
+    "zhujiemian_haoyou"
+   ],
+   "sprites": 140
+  },
+  "Dungeon": {
+   "screens": [
+    "fuben_babidifeichuan",
+    "fuben_duohuikalinta",
+    "fuben_hongchoujunyaosai",
+    "fuben_jingshenshiguangwu",
+    "fuben_shijieboss",
+    "fuben_zhujiemian",
+    "fuben_zuiqiangzhanshi",
+    "Item_duohuikalinta_Buffjiacheng",
+    "Item_duohuikalinta_paihangbang",
+    "Item_duohuikalinta_scene1",
+    "Item_duohuikalinta_scene2",
+    "Item_hongchoujun_zhanji",
+    "Item_shijieboss_jishajilu",
+    "Item_shijieboss_shanghaipaihang",
+    "Item_tansuo_shiqu2",
+    "Item_xingqiushouwei_jilu",
+    "kalinta_saodangwancheng",
+    "tanchu_duohuikalinta_BUFFxuanze",
+    "tanchu_duohuikalinta_nanduxuanze",
+    "tanchu_duohuikalinta_paihangbang",
+    "tanchu_hongchoujun_judian",
+    "tanchu_hongchoujun_zhanji",
+    "tanchu_jingshenshiguangwu_nanduxuanze",
+    "tanchu_shijieboss_jishajilu",
+    "tanchu_tansuo_shiqu1",
+    "tanchu_tansuo_shiqu2",
+    "zhujiemian_tansuo",
+    "zhujiemian_xingqiushouwei",
+    "zhujiemian_xingqiu_tansuo"
+   ],
+   "sprites": 157
+  },
+  "Login": {
+   "screens": [
+    "fuwuqi",
+    "Item_fuwuqi_quyu",
+    "Item_fuwuqi_xuanqu",
+    "Item_fuwuqi_zhanghaozhandui",
+    "Login",
+    "login_loading",
+    "login_xiugaimima",
+    "login_zhanghaozhuce"
+   ],
+   "sprites": 27
+  },
+  "Stage": {
+   "screens": [
+    "guanqia_page",
+    "guanqia_xuanguan",
+    "Item_guanqia_page",
+    "Item_jiesuan_saodangwancheng",
+    "Item_xuanguan",
+    "jiesuan_gongneng_jiesuo",
+    "jiesuan_saodangwancheng",
+    "jiesuan_shengli",
+    "jiesuan_shibai",
+    "tanchu_jiesuan_shanghaitongji"
+   ],
+   "sprites": 34
+  },
+  "Hatch": {
+   "screens": [
+    "hatch_chooseincense",
+    "hatch_chooseprop",
+    "hatch_main",
+    "hatch_ornament",
+    "hatch_ornament_place",
+    "hatch_posterity_detail",
+    "hatch_successful",
+    "Item_hatch_incense",
+    "Item_hatch_ornament",
+    "Item_hatch_posterity",
+    "tanchu_hatch_chushou"
+   ],
+   "sprites": 9
+  },
+  "Event": {
+   "screens": [
+    "huodong_baiwanzhaocai",
+    "huodong_fanbeizhuanpan",
+    "huodong_longhun",
+    "huodong_qitiankuanghuan",
+    "huodong_saiyaren",
+    "huodong_shikongxunluodui",
+    "huodong_shouchong",
+    "huodong_xianshihuoban",
+    "huodong_xianshimiaosha",
+    "huodong_yunyinghuodong",
+    "Item_bwzcjilu",
+    "Item_daoju_xianshimiaosha",
+    "Item_huodong_qitiankuanghuan",
+    "Item_longhun",
+    "Item_xianshihuoban_jiangli",
+    "Item_xianshihuoban_jifenpaiming",
+    "Item_yunyinghuodong_aoshiqunxiong",
+    "Item_yunyinghuodong_caidan",
+    "Item_yunyinghuodong_dengjilibao",
+    "Item_yunyinghuodong_dengjilibao1",
+    "Item_yunyinghuodong_dengjilibao2",
+    "Item_yunyinghuodong_dengjilibao3",
+    "Item_yunyinghuodong_guaguale",
+    "Item_yunyinghuodong_guaguale2",
+    "Item_yunyinghuodong_haibao",
+    "Item_yunyinghuodong_jubaopen",
+    "Item_yunyinghuodong_touzijihua",
+    "Item_yunyinghuodong_touzijihua1",
+    "Item_yunyinghuodong_wubeifanzuan",
+    "Item_yunyinghuodong_xingyunfanpai",
+    "Item_zhuanpan",
+    "tanchu_huodong_pingfen",
+    "tanchu_huodong_xianshihuoban_jifenpaiming",
+    "tanchu_huodong_xianshihuodong",
+    "tanchu_saiyaren_huanquyingxiong",
+    "tanchu_saiyaren_tiaozhanjiangli"
+   ],
+   "sprites": 185
+  },
+  "Crystal": {
+   "screens": [
+    "Item_crystal_collect_shuxing",
+    "Item_crystal_tujian",
+    "Item_crystal_xixuan",
+    "Item_crystal_xuanze",
+    "tanchu_crystal_bacth",
+    "tanchu_crystal_choose",
+    "tanchu_crystal_guanzhu_result",
+    "tanchu_crystal_xixuan",
+    "zhujiemian_crysta",
+    "zhujiemian_crysta_single"
+   ],
+   "sprites": 21
+  },
+  "Rune": {
+   "screens": [
+    "Item_fuwen_jingyan",
+    "Item_fuwen_shuxing",
+    "tanchu_fuwen_zengjiajingyan"
+   ],
+   "sprites": 1
+  },
+  "Reward": {
+   "screens": [
+    "Item_jiangli",
+    "Item_jiangli_qiandao",
+    "Item_jiangli_renwu",
+    "jiangli"
+   ],
+   "sprites": 14
+  },
+  "Guild": {
+   "screens": [
+    "Item_lianmeng_benmengjifenbang",
+    "Item_lianmeng_chengyuan",
+    "Item_lianmeng_chengyuan1",
+    "Item_lianmeng_chengyuanguanli",
+    "Item_lianmeng_guanghuan_zengjiajingyan",
+    "Item_lianmeng_jianglishuoming",
+    "Item_lianmeng_jiarulianmeng",
+    "Item_lianmeng_juesai",
+    "Item_lianmeng_paihangbang",
+    "Item_lianmeng_rizhi",
+    "Item_lianmeng_shangcimengzhanbang",
+    "Item_lianmeng_shanghaipaihangbang",
+    "Item_lianmeng_shenqingshenhe",
+    "Item_lianmeng_xuanguan",
+    "Item_lianmeng_xuantubiao",
+    "tanchu_lianmeng_benmengjifenbang",
+    "tanchu_lianmeng_chengyuanguanli",
+    "tanchu_lianmeng_guanghuan_zengjiajingyan",
+    "tanchu_lianmeng_guanli",
+    "tanchu_lianmeng_jianglishuoming",
+    "tanchu_lianmeng_juanxian",
+    "tanchu_lianmeng_lianmengguanghuan",
+    "tanchu_lianmeng_paihangbang",
+    "tanchu_lianmeng_rizhi",
+    "tanchu_lianmeng_shanghaipaihangbang",
+    "tanchu_lianmeng_shenqingshenhe",
+    "tanchu_lianmeng_shezhi",
+    "tanchu_lianmeng_xingqiudazhan_chengbaoguanghuan",
+    "tanchu_lianmeng_xingqiudazhan_shiduan",
+    "tanchu_lianmeng_xiugaigonggao",
+    "tanchu_lianmeng_xiugaitubiao",
+    "tanchu_lianmeng_xuanguan",
+    "tanchu_lianmeng_xuanzetubiao",
+    "zhujiemian_lianmeng",
+    "zhujiemian_lianmeng_baoming",
+    "zhujiemian_lianmeng_chengyuan",
+    "zhujiemian_lianmeng_jiarulianmeng",
+    "zhujiemian_lianmeng_juesai",
+    "zhujiemian_lianmeng_shijiezhankuang",
+    "zhujiemian_lianmeng_xiangqing",
+    "zhujiemian_lianmeng_xingqiudazhan",
+    "zhujiemian_lianmeng_xuanguan",
+    "zhujiemian_lianmeng_yusai",
+    "zhujiemian_lianmeng_zhanzheng"
+   ],
+   "sprites": 165
+  },
+  "Chat": {
+   "screens": [
+    "Item_liaotian",
+    "Item_liaotian_biaoqing",
+    "liaotian"
+   ],
+   "sprites": 10
+  },
+  "Gacha": {
+   "screens": [
+    "Item_niudan_choukachenggong",
+    "tanchu_niudan_choukachenggong"
+   ],
+   "sprites": 2
+  },
+  "Hero": {
+   "screens": [
+    "Item_shangzhenxuanze_skxld",
+    "Item_shangzhenxuanze_yxhb",
+    "Item_shengjie_suipian",
+    "Item_shengjie_yingxiong",
+    "Item_xiangqing2_shuxing",
+    "Item_xuyuan_yingxiong",
+    "Item_yingxiongdiantang_nandu",
+    "Item_yingxiong_cangku",
+    "Item_yingxiong_diantang",
+    "Item_yingxiong_jingyan",
+    "Item_yingxiong_tujian",
+    "jineng_jiesuo",
+    "tanchu_character_jingyan",
+    "tanchu_shangzhenxuanze_skxld",
+    "tanchu_shangzhenxuanze_yxhb",
+    "tanchu_shengji_jingyan",
+    "tanchu_tujian_huodetujing",
+    "tanchu_yingxiongbang",
+    "Tips_jineng",
+    "yingxiong_cangku",
+    "yingxiong_chakanbieren",
+    "yingxiong_diantang_nandu",
+    "yingxiong_shengjie",
+    "yingxiong_tujian",
+    "yingxiong_xiangqing",
+    "yingxiong_xiangqing2",
+    "yingxiong_xiangqing_single",
+    "yingxiong_xuyuanxuanze",
+    "yingxiong_zhanduishengji",
+    "yingxiong_zhuansheng",
+    "zhujiemian_hero",
+    "zhujiemian_yingxiong_diantang"
+   ],
+   "sprites": 84
+  },
+  "Settings": {
+   "screens": [
+    "Item_shezhi_xitong",
+    "Item_shezhi_xuantouxiang",
+    "tanchu_shezhi_bianjimingzi",
+    "tanchu_shezhi_kefu",
+    "tanchu_shezhi_touxiangkuang",
+    "tanchu_shezhi_xiangxiziliao",
+    "tanchu_shezhi_xitong",
+    "tanchu_shezhi_xuantouxiang"
+   ],
+   "sprites": 25
+  },
+  "WorldMatch": {
+   "screens": [
+    "Item_worldmatch_cheer",
+    "Item_worldmatch_export",
+    "Item_worldmatch_gradeAward",
+    "Item_worldmatch_honour_rank",
+    "Item_worldmatch_mode",
+    "Item_worldmatch_record",
+    "Item_worldmatch_scoreAward",
+    "Item_worldmatch_shangzhenxuanze",
+    "tanchu_worldmatch_honourItemDetail",
+    "tanchu_worldmatch_improveduan",
+    "worldmatch_announce",
+    "worldmatch_award",
+    "worldmatch_cheer",
+    "worldmatch_embattle",
+    "worldmatch_exportdetail",
+    "worldmatch_fight_record",
+    "worldmatch_honour",
+    "worldmatch_jiesuan",
+    "worldmatch_main",
+    "worldmatch_mode",
+    "worldmatch_opponentinfo",
+    "worldmatch_shangzhenxuanze",
+    "worldmatch_teamdetail"
+   ],
+   "sprites": 96
+  },
+  "Arena": {
+   "screens": [
+    "Item_wudaohui_jingcaisaishi",
+    "Item_wudaohui_paihangbang1",
+    "Item_wudaohui_paihangbang2",
+    "Item_wudaohui_zhanji",
+    "Item_yuzhouwudaohui",
+    "Item_yuzhouwudaohui_paiming",
+    "Item_zuiqiangwangzhe_mingdan",
+    "Item_zuiqiangzhanshi_paihangbang",
+    "Item_zuiqiangzhanshi_zhanji",
+    "tanchu_wudaohui_jiangli_yulan",
+    "tanchu_wudaohui_jingcai",
+    "tanchu_wudaohui_paihangbang",
+    "tanchu_wudaohui_paimingjiangli",
+    "tanchu_wudaohui_zhanji",
+    "tanchu_zuiqiangwangzhe_guizeshuoming",
+    "tanchu_zuiqiangzhanshi_jingcai",
+    "tanchu_zuiqiangzhanshi_paihangbang",
+    "tanchu_zuiqiangzhanshi_zhanji",
+    "zhujiemian_wudaohui",
+    "zhujiemian_yuzhouwudaohui",
+    "zhujiemian_zuiqiangwangzhe"
+   ],
+   "sprites": 33
+  },
+  "Main": {
+   "screens": [
+    "Item_xiaozhushou",
+    "main",
+    "tanchu_caidanlan",
+    "tanchu_gonggao",
+    "tanchu_xiaozhushou",
+    "zhujiemian_pingce"
+   ],
+   "sprites": 108
+  },
+  "Mail": {
+   "screens": [
+    "Item_youxiang_youjian",
+    "tanchu_youjian_xinxi",
+    "youxiang"
+   ],
+   "sprites": 7
+  },
+  "Tutorial": {
+   "screens": [
+    "Tips_xinshouyindao",
+    "Tips_xinshouyindao1",
+    "Tips_xinshouyindao2",
+    "Tips_xinshouyindao3"
+   ],
+   "sprites": 0
+  },
+  "Forge": {
+   "screens": [
+    "zhujiemian_ronglu_fenjie",
+    "zhujiemian_ronglu_hecheng"
+   ],
+   "sprites": 40
+  },
+  "Icons/Equips": {
+   "screens": [],
+   "sprites": 234
+  },
+  "Common": {
+   "screens": [],
+   "sprites": 430
+  },
+  "Other": {
+   "screens": [],
+   "sprites": 754
+  },
+  "Icons/Skills": {
+   "screens": [],
+   "sprites": 373
+  },
+  "Icons/Stages": {
+   "screens": [],
+   "sprites": 77
+  },
+  "Icons/Runes": {
+   "screens": [],
+   "sprites": 36
+  },
+  "Icons/Items": {
+   "screens": [],
+   "sprites": 287
+  },
+  "Icons/Heroes": {
+   "screens": [],
+   "sprites": 225
+  },
+  "Icons/Monsters": {
+   "screens": [],
+   "sprites": 26
+  },
+  "Icons/Crystals": {
+   "screens": [],
+   "sprites": 8
+  }
+ }
+}

@@ -1,0 +1,23 @@
+# Graphify: chỉ lập bản đồ code trong Assets và Packages.
+# Phạm vi đặt ở đây thay vì cờ --no-gitignore: cờ đó chỉ lưu trong graphify-out, mất thư mục là mất luôn Packages/VTC_*.
+/*
+!/Assets/
+!/Packages/
+!/Packages/*/
+
+# Không phải code
+*.json
+*.md
+*.yml
+*.yaml
+*.csproj
+*.sln
+**/.git/
+
+Assets/Plugins/
+Assets/TextMesh Pro/
+Assets/StompyRobot/
+Assets/BuildReport/
+Assets/NiceVibrations/
+Assets/Ultimate Joystick/
+Packages/VTC_MCP/
