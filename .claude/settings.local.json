@@ -1,0 +1,77 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__UNITY-MCP__.*|Agent|Task",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:26581/hooks/claude",
+            "timeout": 5,
+            "headers": {
+              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
+            }
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:26581/hooks/claude",
+            "timeout": 5,
+            "headers": {
+              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
+            }
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:26581/hooks/claude",
+            "timeout": 5,
+            "headers": {
+              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
+            }
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:26581/hooks/claude",
+            "timeout": 5,
+            "headers": {
+              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
+            }
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:26581/hooks/claude",
+            "timeout": 5,
+            "headers": {
+              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
