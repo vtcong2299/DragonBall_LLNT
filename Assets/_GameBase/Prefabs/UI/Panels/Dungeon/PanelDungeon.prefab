@@ -598,6 +598,7 @@ GameObject:
   - component: {fileID: 4296046589157323318}
   - component: {fileID: 2143097045297141858}
   - component: {fileID: 4002867211018981312}
+  - component: {fileID: 4481082565953523902}
   m_Layer: 5
   m_Name: Img16
   m_TagString: Untagged
@@ -662,6 +663,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &4481082565953523902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090707830133535745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4e4599bac586947843e0f3b5c9e0bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBall.SafeAreaBleed
+  _edges: 12
+  _keepChildren: 0
+  _rect: {fileID: 4296046589157323318}
+  _fitter: {fileID: 8703713231360629368}
 --- !u!1 &1130496933005129660
 GameObject:
   m_ObjectHideFlags: 0
@@ -5005,6 +5022,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3327691806911655108}
+  - component: {fileID: 8703713231360629368}
   m_Layer: 5
   m_Name: Content
   m_TagString: Untagged
@@ -5032,6 +5050,22 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &8703713231360629368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122703674019034787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3c6c25dc40008047b133a8eb56e436a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: vtcong.orther.core::Vtcong.Extensions.SafeAreaFitter
+  _portraitEdges: 12
+  _landscapeEdges: 12
+  _balanceLandscape: 1
+  _rect: {fileID: 3327691806911655108}
 --- !u!1 &6168288101976504570
 GameObject:
   m_ObjectHideFlags: 0
@@ -7411,6 +7445,7 @@ GameObject:
   - component: {fileID: 8138864958669635128}
   - component: {fileID: 549367713234616754}
   - component: {fileID: 3316039724155537929}
+  - component: {fileID: 8224399911381624218}
   m_Layer: 5
   m_Name: ImgYxBg
   m_TagString: Untagged
@@ -7475,3 +7510,19 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &8224399911381624218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9147161747301296972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4e4599bac586947843e0f3b5c9e0bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBall.SafeAreaBleed
+  _edges: 12
+  _keepChildren: 0
+  _rect: {fileID: 8138864958669635128}
+  _fitter: {fileID: 8703713231360629368}

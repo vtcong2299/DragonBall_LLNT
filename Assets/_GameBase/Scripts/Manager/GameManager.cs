@@ -7,6 +7,10 @@ namespace DragonBall
     [Singleton("GameManager", true)]
     public class GameManager : SerializedSingleton<GameManager>
     {
+        public SpriteCollection spriteCollection;
+        public DataCollection dataCollection;
+        public ObjectPool objectPool;
+
         public override void Init()
         {
             QualitySettings.vSyncCount = 0;

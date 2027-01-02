@@ -2367,9 +2367,9 @@ RectTransform:
   - {fileID: 5870823827546005916}
   m_Father: {fileID: 1416485796322459032}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0.5}
-  m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: -285.3817, y: -5.000099}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 354.6183, y: -5.000099}
   m_SizeDelta: {x: 465, y: 57}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3293179255632061964
@@ -3812,6 +3812,7 @@ GameObject:
   - component: {fileID: 5127222335304208724}
   - component: {fileID: 7849587789474806038}
   - component: {fileID: 816015112969714276}
+  - component: {fileID: 7397275106695665551}
   m_Layer: 5
   m_Name: Img1
   m_TagString: Untagged
@@ -3876,6 +3877,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7397275106695665551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5569737415876354664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4e4599bac586947843e0f3b5c9e0bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBall.SafeAreaBleed
+  _edges: 12
+  _keepChildren: 0
+  _rect: {fileID: 5127222335304208724}
+  _fitter: {fileID: 6504019571483712676}
 --- !u!1 &5842916698419984911
 GameObject:
   m_ObjectHideFlags: 0
@@ -5102,6 +5119,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6007520360693032288}
+  - component: {fileID: 6504019571483712676}
   m_Layer: 5
   m_Name: Content
   m_TagString: Untagged
@@ -5129,6 +5147,22 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &6504019571483712676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7859083703744328438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3c6c25dc40008047b133a8eb56e436a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: vtcong.orther.core::Vtcong.Extensions.SafeAreaFitter
+  _portraitEdges: 12
+  _landscapeEdges: 12
+  _balanceLandscape: 1
+  _rect: {fileID: 6007520360693032288}
 --- !u!1 &7864939465287126909
 GameObject:
   m_ObjectHideFlags: 0

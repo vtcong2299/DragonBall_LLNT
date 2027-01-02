@@ -1182,6 +1182,7 @@ GameObject:
   - component: {fileID: 4933015587265487868}
   - component: {fileID: 1133591790428460062}
   - component: {fileID: 6658744442329540600}
+  - component: {fileID: 3048640582570421051}
   m_Layer: 5
   m_Name: ImgYxBg
   m_TagString: Untagged
@@ -1247,6 +1248,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3048640582570421051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1578948173365735388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4e4599bac586947843e0f3b5c9e0bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBall.SafeAreaBleed
+  _edges: 12
+  _keepChildren: 0
+  _rect: {fileID: 4933015587265487868}
+  _fitter: {fileID: 5264336842252588409}
 --- !u!1 &1579467311652205723
 GameObject:
   m_ObjectHideFlags: 0
@@ -1650,6 +1667,7 @@ GameObject:
   - component: {fileID: 8914963321986358540}
   - component: {fileID: 5898023338167931796}
   - component: {fileID: 2704509421458451261}
+  - component: {fileID: 2824393740346906342}
   m_Layer: 5
   m_Name: Img16
   m_TagString: Untagged
@@ -1714,6 +1732,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &2824393740346906342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996307173136140098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4e4599bac586947843e0f3b5c9e0bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBall.SafeAreaBleed
+  _edges: 12
+  _keepChildren: 0
+  _rect: {fileID: 8914963321986358540}
+  _fitter: {fileID: 5264336842252588409}
 --- !u!1 &2124871954922009454
 GameObject:
   m_ObjectHideFlags: 0
@@ -7381,6 +7415,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1287067343781788125}
+  - component: {fileID: 5264336842252588409}
   m_Layer: 5
   m_Name: Content
   m_TagString: Untagged
@@ -7408,6 +7443,22 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5264336842252588409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8360202011133354324}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3c6c25dc40008047b133a8eb56e436a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: vtcong.orther.core::Vtcong.Extensions.SafeAreaFitter
+  _portraitEdges: 12
+  _landscapeEdges: 12
+  _balanceLandscape: 1
+  _rect: {fileID: 1287067343781788125}
 --- !u!1 &8455120051648518693
 GameObject:
   m_ObjectHideFlags: 0

@@ -23,6 +23,7 @@ namespace DragonBall
 
         public bool IsReady { get; private set; } // Start xong
 
+        public MapManager mapManager;
         public UIManager uiManager;
 
         public override void Init()
@@ -32,12 +33,14 @@ namespace DragonBall
 #if UNITY_EDITOR
         private void OnValidate()
         {
+            if (!mapManager) mapManager = FindAnyObjectByType<MapManager>();
             if (!uiManager) uiManager = FindAnyObjectByType<UIManager>();
         }
 #endif
 
         private void Start()
         {
+            mapManager.StartClass();
             uiManager.StartClass();
             IsReady = true;
         }

@@ -2560,6 +2560,7 @@ GameObject:
   - component: {fileID: 3969652900723455510}
   - component: {fileID: 1845354916771872959}
   - component: {fileID: 396095338890488035}
+  - component: {fileID: 1314142926621081986}
   m_Layer: 5
   m_Name: GroupShowTipsPanel
   m_TagString: Untagged
@@ -2625,6 +2626,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1314142926621081986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2983815144407162228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4e4599bac586947843e0f3b5c9e0bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBall.SafeAreaBleed
+  _edges: 12
+  _keepChildren: 1
+  _rect: {fileID: 3969652900723455510}
+  _fitter: {fileID: 9189877388457775472}
 --- !u!1 &3050552299325613571
 GameObject:
   m_ObjectHideFlags: 0
@@ -2709,6 +2726,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7766485289770733879}
+  - component: {fileID: 9189877388457775472}
   m_Layer: 5
   m_Name: Content
   m_TagString: Untagged
@@ -2744,6 +2762,22 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &9189877388457775472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3361059221781599315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3c6c25dc40008047b133a8eb56e436a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: vtcong.orther.core::Vtcong.Extensions.SafeAreaFitter
+  _portraitEdges: 12
+  _landscapeEdges: 12
+  _balanceLandscape: 1
+  _rect: {fileID: 7766485289770733879}
 --- !u!1 &3385265387056862665
 GameObject:
   m_ObjectHideFlags: 0
@@ -6728,7 +6762,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -456.3589, y: -1.4801}
+  m_AnchoredPosition: {x: -456.3589, y: -1.4801025}
   m_SizeDelta: {x: 660, y: 160}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &7154257617046210524

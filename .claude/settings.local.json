@@ -1,5 +1,39 @@
 {
   "hooks": {
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \u0022C:/Users/hungm/.vtc/agent-progress/hook.js\u0022",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:26581/hooks/claude",
+            "timeout": 5,
+            "headers": {
+              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
+            }
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \u0022C:/Users/hungm/.vtc/agent-progress/hook.js\u0022",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
       {
         "matcher": "mcp__UNITY-MCP__.*|Agent|Task",
@@ -33,20 +67,6 @@
     "PostToolUseFailure": [
       {
         "matcher": "Agent|Task",
-        "hooks": [
-          {
-            "type": "http",
-            "url": "http://127.0.0.1:26581/hooks/claude",
-            "timeout": 5,
-            "headers": {
-              "Authorization": "Bearer 1BcCJwjJTb45yUiDun7W_FYNcIYgO5A4E2ONSW2WFRo"
-            }
-          }
-        ]
-      }
-    ],
-    "SubagentStart": [
-      {
         "hooks": [
           {
             "type": "http",
